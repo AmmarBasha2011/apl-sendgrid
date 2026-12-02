@@ -1,0 +1,18 @@
+{
+  "name": "sendgrid",
+  "version": "1.0.0",
+  "title": "مكتبة sendgrid للغة APL",
+  "description": "إرسال البريد. كلمات عربية للغة APL تلف حزمة sendgrid.",
+  "entry": "sendgrid_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "sendgrid"
+  ],
+  "keywords": [
+    "apl",
+    "arabic",
+    "sendgrid"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-sendgrid"
+}

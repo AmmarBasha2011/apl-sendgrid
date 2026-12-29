@@ -1,3 +1,5 @@
+Last updated: 2026-12-02
+
 # مكتبة sendgrid للغة APL
 
 إرسال البريد. كلمات عربية للغة APL تلف حزمة Python الحقيقية `sendgrid`.
